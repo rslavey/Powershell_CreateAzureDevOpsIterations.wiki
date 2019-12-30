@@ -1,0 +1,1 @@
+Please note: this does not use the Microsoft supported Azure DevOps API. I was unable to find Admin methods in the API. If this exists and I'm unaware, please let me know.
